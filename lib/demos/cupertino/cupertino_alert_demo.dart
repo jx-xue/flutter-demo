@@ -4,9 +4,10 @@
 
 import 'package:flutter/cupertino.dart';
 
-import 'package:flutter_gen/gen_l10n/gallery_localizations.dart';
 import 'package:gallery/data/gallery_options.dart';
 import 'package:gallery/demos/cupertino/demo_types.dart';
+
+import '../../../l10n/gallery_localizations.dart';
 
 // BEGIN cupertinoAlertDemo
 

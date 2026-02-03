@@ -4,11 +4,12 @@
 
 import 'package:flutter/widgets.dart';
 
-import 'package:flutter_gen/gen_l10n/gallery_localizations.dart';
 import 'package:gallery/studies/rally/charts/pie_chart.dart';
 import 'package:gallery/studies/rally/data.dart';
 import 'package:gallery/studies/rally/finance.dart';
 import 'package:gallery/studies/rally/tabs/sidebar.dart';
+
+import '../../../l10n/gallery_localizations.dart';
 
 class BudgetsView extends StatefulWidget {
   const BudgetsView({super.key});

@@ -3,7 +3,6 @@
 // found in the LICENSE file.
 
 import 'package:flutter/material.dart';
-import 'package:flutter_gen/gen_l10n/gallery_localizations.dart';
 import 'package:gallery/data/gallery_options.dart';
 import 'package:gallery/studies/crane/backdrop.dart';
 import 'package:gallery/studies/crane/eat_form.dart';
@@ -11,6 +10,8 @@ import 'package:gallery/studies/crane/fly_form.dart';
 import 'package:gallery/studies/crane/routes.dart' as routes;
 import 'package:gallery/studies/crane/sleep_form.dart';
 import 'package:gallery/studies/crane/theme.dart';
+
+import '../../../l10n/gallery_localizations.dart';
 
 class CraneApp extends StatelessWidget {
   const CraneApp({super.key});
